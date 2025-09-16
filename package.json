@@ -1,0 +1,20 @@
+{
+  "name": "tldraw-augmentation-test",
+  "version": "1.0.0",
+  "description": "Basic TypeScript monorepo with project references",
+  "private": true,
+  "workspaces": [
+    "app1",
+    "app2"
+  ],
+  "scripts": {
+    "build": "tsc --build",
+    "clean": "tsc --build --clean",
+    "dev:app1": "tsc --build app1 && node app1/dist/index.js",
+    "dev:app2": "tsc --build app2 && node app2/dist/index.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "prettier": {}
+}
